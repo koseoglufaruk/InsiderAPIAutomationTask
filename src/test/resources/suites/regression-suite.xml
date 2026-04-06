@@ -1,0 +1,48 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Petstore API - Regression Suite" verbose="1" parallel="classes" thread-count="3">
+    <listeners>
+        <listener class-name="com.petstore.listeners.TestListener"/>
+    </listeners>
+
+    <test name="Create Pet Tests">
+        <classes>
+            <class name="com.petstore.tests.CreatePetTest"/>
+        </classes>
+    </test>
+
+    <test name="Get Pet By ID Tests">
+        <classes>
+            <class name="com.petstore.tests.GetPetByIdTest"/>
+        </classes>
+    </test>
+
+    <test name="Find Pet By Status Tests">
+        <classes>
+            <class name="com.petstore.tests.FindPetByStatusTest"/>
+        </classes>
+    </test>
+
+    <test name="Update Pet Tests">
+        <classes>
+            <class name="com.petstore.tests.UpdatePetTest"/>
+        </classes>
+    </test>
+
+    <test name="Update Pet Form Tests">
+        <classes>
+            <class name="com.petstore.tests.UpdatePetFormTest"/>
+        </classes>
+    </test>
+
+    <test name="Delete Pet Tests">
+        <classes>
+            <class name="com.petstore.tests.DeletePetTest"/>
+        </classes>
+    </test>
+
+    <test name="CRUD Lifecycle Tests" parallel="false">
+        <classes>
+            <class name="com.petstore.tests.PetCrudLifecycleTest"/>
+        </classes>
+    </test>
+</suite>
